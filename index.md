@@ -11,13 +11,13 @@ layout: page
 
 This website contains a table of <span id="blurb-count"></span> vetted Off-NIME references deemed to be relevant to the NIME community. This includes materials from conferences that predated NIME (CMJ, ICMC; so-called ["prehistoric NIME"](https://nime.org/proceedings/2023/nime2023_8.pdf)) as well as concurrent conferences, publications, and books, currently from around <span id="min-year"></span> to <span id="max-year"></span>. 
 
-There are several datasets, selectable in the dropdown above the table: 
+<!-- There are several datasets, selectable in the dropdown above the table: 
 
 1. [Computer Music Journal (CMJ)](https://www.computermusicjournal.org/)
 2. [International Computer Music Conference (ICMC)](https://quod.lib.umich.edu/i/icmc/)
 3. [Interactive Systems and Instrument Design in Music Working Group (ISIDM)](https://www.sensorwiki.org/isidm) 
 4. From-NIME: NIME-cited works, including [Alexander Jensenius' recursive NIME search in his NIME Literature Atlas](https://alexarje.github.io/off-nime/atlas/)
-5. Extras: Various other works, including specific requests
+5. Extras: Various other works, including specific requests -->
 
 If you would like to get involved with cleaning any references, or with adding new datasets/features, check out [README.md in the GitHub repo](https://github.com/IDMIL/off-nime).
 
@@ -38,7 +38,7 @@ Other features of this table include the search bar, column sorting (click the h
 
 <input type="text" id="table-search" onkeyup="searchTable();" placeholder="Search...">
 
-<label for="html">Dataset:</label>
+<!-- <label for="html">Dataset:</label>
 <select>
     <option onclick="filterTable('')">All</option>
     <option onclick="filterTable('CMJ')">CMJ</option>
@@ -46,7 +46,7 @@ Other features of this table include the search bar, column sorting (click the h
     <option onclick="filterTable('ISIDM')">ISIDM</option>
     <option onclick="filterTable('From-NIME')">From-NIME</option>
     <option onclick="filterTable('Extras')">Extras</option>
-</select>
+</select> -->
 
 <div class="scrollableTable">
 <table id="bibliography-table" class="sortable">
