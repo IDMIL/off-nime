@@ -5,7 +5,7 @@ const miniSearch = new MiniSearch({
     searchOptions: {
         prefix: true,
         boost: { title: 2 },
-        fuzzy: 1
+        fuzzy: 0.5
     }
 });
 
@@ -34,8 +34,8 @@ function filterTable(query) {
             filterVisibleRows.push({
                 id: i,
                 year: tds[0].textContent,
-                authors: tds[2].textContent,
-                title: tds[1].textContent,
+                authors: tds[1].textContent,
+                title: tds[2].textContent,
                 type: tds[3].textContent,
                 publication: tds[4].textContent,
                 htmlObject: tr
@@ -80,10 +80,8 @@ function searchTable() {
     miniSearch.addAll(filterVisibleRows);
     let results = miniSearch.search(searchTerm);
 
-    for (const result of results) {
-        if (result.score > 0.7) {
-            result.htmlObject.style.display = "";
-        }
+    for (let i = 0; i < Math.min(10, results.length); i++) {
+        results[i].htmlObject.style.display = "";
     }
 
     updateNumEntries();

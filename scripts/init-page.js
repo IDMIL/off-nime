@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const table = document.getElementById("bibliography-table");
 
     if (table) {
-        console.log("Table loaded, initializing page...");
+        // console.log("Table loaded, initializing page...");
         initPage();
     }
 });
