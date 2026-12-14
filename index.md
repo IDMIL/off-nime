@@ -25,12 +25,13 @@ Other features of this table include the search bar, column sorting (click the h
 
 <head>
     <link rel="stylesheet" href="styles.css">
-    <script src="scripts/min-max-year.js" async></script>
-    <script src="scripts/num-entries.js" async></script>
-    <script src="scripts/search-and-filter.js" async></script>
-    <script src="scripts/sorttable.js" async></script>
-    <script src="scripts/copy-bibtex.js" async></script>
-    <script src="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.min.js" async></script>
+    <script src="scripts/min-max-year.js"></script>
+    <script src="scripts/num-entries.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.min.js"></script>
+    <script src="scripts/search-and-filter.js"></script>
+    <script src="scripts/sorttable.js"></script>
+    <script src="scripts/copy-bibtex.js"></script>
+    <script src="scripts/init-page.js"></script>
 </head>
 
 <button id="download-all-button" onclick="downloadAll()">Click here to download all entries as a single BibTeX file</button>

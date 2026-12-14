@@ -1,4 +1,13 @@
 let filterVisibleRows = [];
+const miniSearch = new MiniSearch({
+    fields: ['year', 'authors', 'title', 'type', 'publication'], 
+    storeFields: ['htmlObject'],
+    searchOptions: {
+        prefix: true,
+        boost: { title: 2 },
+        fuzzy: 1
+    }
+});
 
 /**
  * Filters the bibliography table by a specific dataset
@@ -59,6 +68,7 @@ function searchTable() {
         for (const filterVisibleRow of filterVisibleRows) {
             filterVisibleRow.htmlObject.style.display = "";
         }
+        updateNumEntries();
         return;
     }
 
@@ -66,19 +76,15 @@ function searchTable() {
         filterVisibleRow.htmlObject.style.display = "none";
     }
 
-    const miniSearch = new MiniSearch({
-        fields: ['year', 'authors', 'title', 'type', 'publication'], 
-        storeFields: ['htmlObject']
-    });
-
+    miniSearch.removeAll();
     miniSearch.addAll(filterVisibleRows);
     let results = miniSearch.search(searchTerm);
 
     for (const result of results) {
-        result.htmlObject.style.display = "";
+        if (result.score > 0.7) {
+            result.htmlObject.style.display = "";
+        }
     }
 
     updateNumEntries();
 }
-
-filterTable('');

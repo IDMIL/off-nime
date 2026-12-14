@@ -14,5 +14,3 @@ function initMinMaxYears() {
     document.getElementById("min-year").innerHTML = minMaxYears[0];
     document.getElementById("max-year").innerHTML = minMaxYears[1];
 }
-
-window.onload = initMinMaxYears();

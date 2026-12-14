@@ -23,5 +23,3 @@ function initNumEntries() {
     document.getElementById("num-entries").innerHTML = `<p>Number of visible entries: ${numEntries}</p>`;
     document.getElementById("blurb-count").innerHTML = `${numEntries}`;
 }
-
-window.onload = initNumEntries();
