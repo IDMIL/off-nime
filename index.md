@@ -5,7 +5,7 @@
 layout: page
 ---
 
-# Off-NIME: NIME papers, chapters and books published outside of the NIME Conference Proceedings
+# Off-NIME: NIME-related papers, chapters and books published outside of the NIME Conference Proceedings
 
 ## What is this resource?
 
